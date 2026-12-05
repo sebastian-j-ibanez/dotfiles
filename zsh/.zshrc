@@ -62,8 +62,7 @@ precmd() {
 # -------
 # ALIASES
 # -------
-alias ls='ls --color=auto'
-alias lsd="eza -lh --group-directories-first --icons=auto"
+alias ls="eza -lh --group-directories-first --icons=auto"
 alias hx="helix"
 alias fx="felix"
 alias rs=". ~/.local/bin/pmenu resume"
@@ -80,6 +79,16 @@ export PATH="$PATH:$HOME/scripts/"
 
 export EDITOR="helix"
 
+# ----
+# FLIP
+# ----
+export GHOSTTY_CONFIG=$HOME/.config/ghostty/config
+export GHOSTTY_DARK="amber"
+export GHOSTTY_LIGHT="rocketpop"
+export HELIX_CONFIG=$HOME/.config/helix/config.toml
+export HELIX_DARK="amber"
+export HELIX_LIGHT="rocketpop"
+
 # ---------------
 # LANGUAGE CONFIG
 # ---------------
@@ -94,33 +103,15 @@ nvm_file="/usr/share/nvm/init-nvm.sh"
 # Cargo
 cargo_file="$HOME/.cargo/env"
 [[ -f $cargo_file ]] && source $cargo_file
+export PATH="$PATH:/home/sebas/.cargo/bin"
 
 # Dotnet
 export PATH="$PATH:/home/sebas/.dotnet/tools"
 
-# Opam
-# BEGIN opam configuration
-# This is useful if you're using opam as it adds:
-#   - the correct directories to the PATH
-#   - auto-completion for the opam binary
-# This section can be safely removed at any time if needed.
-[[ ! -r '/home/sebas/.opam/opam-init/init.zsh' ]] || source '/home/sebas/.opam/opam-init/init.zsh' > /dev/null 2> /dev/null
-# END opam configuration
-
 # GHCup
 export PATH="$HOME/.ghcup/bin:$HOME/.cabal/bin:$PATH"
 
-# Gerbil Scheme
-export PATH="$PATH:/opt/gerbil/bin/"
-export GERBIL_STD_LIB="/opt/gerbil/src/std"
+# Roc nightly compiler
+export PATH="$PATH:/home/sebas/Code/languages-for-compilers/roc_nightly-linux_x86_64-2026-11-15-f25da45"
 
-# ----
-# FLIP
-# ----
-export GHOSTTY_CONFIG=$HOME/.config/ghostty/config
-export GHOSTTY_DARK="mycelium"
-export GHOSTTY_LIGHT="eiffel_plain"
-export HELIX_CONFIG=$HOME/.config/helix/config.toml
-export HELIX_DARK="mycelium"
-export HELIX_LIGHT="eiffel_plain"
-
+export PATH="$PATH:/home/sebas/Code/roc/hello-world/roc-linux_x86_64-0.1.0"

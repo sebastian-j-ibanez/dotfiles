@@ -1,0 +1,161 @@
+## roc_light
+## Light variant of roc, on simic's near-white base.
+## Violet keywords, operators and punctuation; deep cyan literals and types;
+## plain near-black identifiers; grey comments. Colors from roc-lang.org's light mode.
+## No bold or italics: color alone marks each kind of token.
+
+# --- syntax ---------------------------------------------------------------
+"comment" = "comment"
+
+"keyword" = "violet"
+"keyword.directive" = "violet"
+"keyword.operator" = "violet"
+"keyword.storage" = "violet"
+"keyword.function" = "violet"
+
+"type" = "cyan"
+"type.builtin" = "cyan"
+"type.parameter" = "fg"
+"type.enum.variant" = "cyan"
+"constructor" = "cyan"
+"namespace" = "cyan"
+"module" = "cyan"
+
+"function" = "fg"
+"function.builtin" = "fg"
+"function.method" = "fg"
+"function.macro" = "violet"
+
+"constant" = "cyan"
+"constant.builtin" = "cyan"
+"constant.numeric" = "cyan"
+"constant.character" = "cyan"
+"constant.character.escape" = "cyan_deep"
+
+"string" = "cyan"
+"string.regexp" = "cyan_deep"
+"string.special" = "cyan_deep"
+
+"variable" = "fg"
+"variable.builtin" = "violet"
+"variable.parameter" = "fg"
+"variable.other.member" = "fg"
+
+"attribute" = "violet"
+"label" = "cyan"
+"tag" = "cyan"
+"operator" = "violet"
+"punctuation" = "violet"
+"punctuation.special" = "violet"
+"special" = "violet"
+
+# --- markup ---------------------------------------------------------------
+"markup.heading" = "violet"
+"markup.heading.marker" = "violet_soft"
+"markup.list" = "violet"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "cyan", underline.style = "line" }
+"markup.link.text" = "cyan_deep"
+"markup.link.label" = "violet"
+"markup.quote" = "comment"
+"markup.raw" = "cyan"
+
+# --- diff -----------------------------------------------------------------
+"diff.plus" = "green"
+"diff.minus" = "red"
+"diff.delta" = "violet"
+
+# --- ui -------------------------------------------------------------------
+"ui.background" = { fg = "fg", bg = "bg" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "fg", bg = "bg_alt" }
+"ui.text.inactive" = "linenr"
+"ui.text.info" = "fg"
+
+"ui.cursor" = { fg = "bg", bg = "violet_soft" }
+"ui.cursor.primary" = { fg = "bg", bg = "fg" }
+"ui.cursor.primary.insert" = { fg = "bg", bg = "cyan" }
+"ui.cursor.primary.select" = { fg = "bg", bg = "violet" }
+"ui.cursor.match" = { fg = "cyan_deep", bg = "selection_alt" }
+
+"ui.selection" = { bg = "selection_alt" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.cursorline.primary" = { bg = "bg_alt" }
+"ui.cursorcolumn.primary" = { bg = "bg_alt" }
+
+"ui.gutter" = { bg = "bg" }
+"ui.gutter.selected" = { bg = "bg_alt" }
+"ui.linenr" = "linenr"
+"ui.linenr.selected" = { fg = "violet", bg = "bg_alt" }
+
+"ui.statusline" = { fg = "fg", bg = "bg_ui" }
+"ui.statusline.inactive" = { fg = "linenr", bg = "bg_ui" }
+"ui.statusline.normal" = { fg = "bg", bg = "violet" }
+"ui.statusline.insert" = { fg = "bg", bg = "cyan" }
+"ui.statusline.select" = { fg = "bg", bg = "violet_deep" }
+
+"ui.bufferline" = { fg = "linenr", bg = "bg_ui" }
+"ui.bufferline.active" = { fg = "fg", bg = "bg" }
+"ui.bufferline.background" = { bg = "bg_ui" }
+
+"ui.popup" = { fg = "fg", bg = "bg_ui" }
+"ui.popup.info" = { fg = "fg", bg = "bg_ui" }
+"ui.help" = { fg = "fg", bg = "bg_ui" }
+"ui.menu" = { fg = "fg", bg = "bg_ui" }
+"ui.menu.selected" = { fg = "fg", bg = "selection" }
+"ui.menu.scroll" = { fg = "violet", bg = "bg_ui" }
+"ui.picker.header" = { bg = "bg_ui" }
+"ui.picker.header.column.active" = { fg = "cyan", underline.style = "line" }
+
+"ui.window" = "border"
+"ui.highlight" = { bg = "selection_alt" }
+"ui.virtual.ruler" = { bg = "bg_alt" }
+"ui.virtual.whitespace" = "border"
+"ui.virtual.indent-guide" = "border"
+"ui.virtual.wrap" = "linenr"
+"ui.virtual.inlay-hint" = "muted"
+"ui.virtual.jump-label" = { fg = "bg", bg = "cyan" }
+
+"ui.debug.breakpoint" = "red"
+"ui.debug.active" = "cyan"
+
+# --- diagnostics ----------------------------------------------------------
+"error" = "red"
+"warning" = "orange"
+"info" = "cyan"
+"hint" = "violet"
+
+"diagnostic.error" = { underline = { style = "curl", color = "red" } }
+"diagnostic.warning" = { underline = { style = "curl", color = "orange" } }
+"diagnostic.info" = { underline = { style = "curl", color = "cyan" } }
+"diagnostic.hint" = { underline = { style = "curl", color = "violet" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+[palette]
+# base from simic
+bg = "#f8f8f8"
+fg = "#222426"
+comment = "#888888"
+
+# roc-lang.org light mode
+violet = "#7c38f5"      # --primary-2 / --violet: links and buttons
+violet_soft = "#9b6bf2" # --primary-1
+violet_deep = "#612bde" # dark half of the logo
+cyan = "#0e9a90"        # --highlight #1bd6bd darkened so it reads on white
+cyan_deep = "#0b7a72"   # deeper cyan for escapes, regexes and link text
+red = "#d43a3a"         # rocketpop red_deep
+orange = "#bf5000"      # --orange
+green = "#0b8400"       # --green
+muted = "#9a9a9a"
+
+# ui neutrals (simic), selections in the site's violet tint
+bg_alt = "#efefef"
+bg_ui = "#e6e6e6"
+border = "#d4d4d4"
+linenr = "#b0b0b0"
+selection = "#ddccfb"
+selection_alt = "#ece2fd"   # --violet-bg

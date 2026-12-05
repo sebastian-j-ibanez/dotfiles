@@ -1,0 +1,32 @@
+# Mono theme for Ghostty
+# Port of the Helix mono theme: monochrome greys on simic's near-white base.
+# Laid out like roc_light (0 = dark text, 7 = darker grey, 8 = comment grey)
+# so Claude Code's ANSI Light theme stays readable.
+# Hue mapping: red -> ink, yellow/blue/magenta -> fg, green/cyan -> mid;
+# bright variants step one shade lighter.
+
+background = #f8f8f8
+foreground = #2f3133
+cursor-color = #2f3133
+cursor-text = #f8f8f8
+selection-background = #dadada
+selection-foreground = #2f3133
+
+# normal
+palette = 0=#2f3133
+palette = 1=#000000
+palette = 2=#626568
+palette = 3=#2f3133
+palette = 4=#2f3133
+palette = 5=#2f3133
+palette = 6=#626568
+palette = 7=#626568
+# bright
+palette = 8=#8e8e8e
+palette = 9=#2f3133
+palette = 10=#8e8e8e
+palette = 11=#626568
+palette = 12=#626568
+palette = 13=#626568
+palette = 14=#8e8e8e
+palette = 15=#b0b0b0

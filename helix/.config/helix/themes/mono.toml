@@ -1,0 +1,153 @@
+## mono
+## Monochrome light theme on simic's near-white base.
+## Four steps of grey do all the work: black keywords, near-black code,
+## mid-grey literals and types, light-grey comments.
+## No bold or italics: shade alone marks each kind of token.
+
+# --- syntax ---------------------------------------------------------------
+"comment" = "comment"
+
+"keyword" = "ink"
+"keyword.directive" = "ink"
+"keyword.operator" = "ink"
+"keyword.storage" = "ink"
+"keyword.function" = "ink"
+
+"type" = "mid"
+"type.builtin" = "mid"
+"type.parameter" = "fg"
+"type.enum.variant" = "mid"
+"constructor" = "mid"
+"namespace" = "mid"
+"module" = "mid"
+
+"function" = "fg"
+"function.builtin" = "fg"
+"function.method" = "fg"
+"function.macro" = "ink"
+
+"constant" = "mid"
+"constant.builtin" = "mid"
+"constant.numeric" = "mid"
+"constant.character" = "mid"
+"constant.character.escape" = "ink"
+
+"string" = "mid"
+"string.regexp" = "ink"
+"string.special" = "ink"
+
+"variable" = "fg"
+"variable.builtin" = "ink"
+"variable.parameter" = "fg"
+"variable.other.member" = "fg"
+
+"attribute" = "ink"
+"label" = "mid"
+"tag" = "ink"
+"operator" = "mid"
+"punctuation" = "mid"
+"punctuation.special" = "ink"
+"special" = "ink"
+
+# --- markup ---------------------------------------------------------------
+"markup.heading" = "ink"
+"markup.heading.marker" = "comment"
+"markup.list" = "mid"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "mid", underline.style = "line" }
+"markup.link.text" = "ink"
+"markup.link.label" = "mid"
+"markup.quote" = "comment"
+"markup.raw" = "mid"
+
+# --- diff -----------------------------------------------------------------
+"diff.plus" = "ink"
+"diff.minus" = "comment"
+"diff.delta" = "mid"
+
+# --- ui -------------------------------------------------------------------
+"ui.background" = { fg = "fg", bg = "bg" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "ink", bg = "bg_alt" }
+"ui.text.inactive" = "linenr"
+"ui.text.info" = "fg"
+
+"ui.cursor" = { fg = "bg", bg = "comment" }
+"ui.cursor.primary" = { fg = "bg", bg = "fg" }
+"ui.cursor.primary.insert" = { fg = "bg", bg = "mid" }
+"ui.cursor.primary.select" = { fg = "bg", bg = "ink" }
+"ui.cursor.match" = { fg = "ink", bg = "selection" }
+
+"ui.selection" = { bg = "selection_alt" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.cursorline.primary" = { bg = "bg_alt" }
+"ui.cursorcolumn.primary" = { bg = "bg_alt" }
+
+"ui.gutter" = { bg = "bg" }
+"ui.gutter.selected" = { bg = "bg_alt" }
+"ui.linenr" = "linenr"
+"ui.linenr.selected" = { fg = "ink", bg = "bg_alt" }
+
+"ui.statusline" = { fg = "fg", bg = "bg_ui" }
+"ui.statusline.inactive" = { fg = "linenr", bg = "bg_ui" }
+"ui.statusline.normal" = { fg = "bg", bg = "fg" }
+"ui.statusline.insert" = { fg = "bg", bg = "mid" }
+"ui.statusline.select" = { fg = "bg", bg = "ink" }
+
+"ui.bufferline" = { fg = "linenr", bg = "bg_ui" }
+"ui.bufferline.active" = { fg = "ink", bg = "bg" }
+"ui.bufferline.background" = { bg = "bg_ui" }
+
+"ui.popup" = { fg = "fg", bg = "bg_ui" }
+"ui.popup.info" = { fg = "fg", bg = "bg_ui" }
+"ui.help" = { fg = "fg", bg = "bg_ui" }
+"ui.menu" = { fg = "fg", bg = "bg_ui" }
+"ui.menu.selected" = { fg = "ink", bg = "selection" }
+"ui.menu.scroll" = { fg = "mid", bg = "bg_ui" }
+"ui.picker.header" = { bg = "bg_ui" }
+"ui.picker.header.column.active" = { fg = "ink", underline.style = "line" }
+
+"ui.window" = "border"
+"ui.highlight" = { bg = "selection_alt" }
+"ui.virtual.ruler" = { bg = "bg_alt" }
+"ui.virtual.whitespace" = "border"
+"ui.virtual.indent-guide" = "border"
+"ui.virtual.wrap" = "linenr"
+"ui.virtual.inlay-hint" = "linenr"
+"ui.virtual.jump-label" = { fg = "bg", bg = "ink" }
+
+"ui.debug.breakpoint" = "ink"
+"ui.debug.active" = "mid"
+
+# --- diagnostics ----------------------------------------------------------
+# Shade plus underline style tell them apart: curl > dashed > dotted.
+"error" = "ink"
+"warning" = "fg"
+"info" = "mid"
+"hint" = "comment"
+
+"diagnostic.error" = { underline = { style = "curl", color = "ink" } }
+"diagnostic.warning" = { underline = { style = "dashed", color = "fg" } }
+"diagnostic.info" = { underline = { style = "dotted", color = "mid" } }
+"diagnostic.hint" = { underline = { style = "dotted", color = "comment" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+[palette]
+# text ramp, darkest to lightest
+ink = "#000000"       # keywords, escapes, headings
+fg = "#2f3133"        # identifiers and functions
+mid = "#626568"       # strings, constants, types, punctuation
+comment = "#8e8e8e"   # comments
+
+# ui neutrals (simic)
+bg = "#f8f8f8"
+bg_alt = "#efefef"
+bg_ui = "#e6e6e6"
+border = "#d4d4d4"
+linenr = "#b0b0b0"
+selection = "#dadada"
+selection_alt = "#e8e8e8"

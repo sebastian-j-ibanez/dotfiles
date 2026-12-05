@@ -1,0 +1,30 @@
+# Roc Light theme for Ghostty
+# Port of the Helix roc_light theme: simic's near-white base with roc-lang.org's light-mode colors.
+# Neutrals + violet/cyan only.
+# Hue mapping: red/magenta -> violet, yellow -> deep violet, green/blue -> cyan, cyan -> deep cyan.
+
+background = #f8f8f8
+foreground = #222426
+cursor-color = #222426
+cursor-text = #f8f8f8
+selection-background = #ddccfb
+selection-foreground = #222426
+
+# normal
+palette = 0=#222426
+palette = 1=#7c38f5
+palette = 2=#0e9a90
+palette = 3=#612bde
+palette = 4=#0e9a90
+palette = 5=#9b6bf2
+palette = 6=#0b7a72
+palette = 7=#6a6c6e
+# bright
+palette = 8=#888888
+palette = 9=#9b6bf2
+palette = 10=#1bbcb3
+palette = 11=#7c38f5
+palette = 12=#1bbcb3
+palette = 13=#9b6bf2
+palette = 14=#0e9a90
+palette = 15=#a0a0a0

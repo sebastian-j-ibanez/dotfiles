@@ -6,7 +6,7 @@ background = #f8f8f8
 foreground = #222426
 cursor-color = #222426
 cursor-text = #f8f8f8
-selection-background = #d3e4f7
+selection-background = #c5daf3
 selection-foreground = #222426
 
 # normal

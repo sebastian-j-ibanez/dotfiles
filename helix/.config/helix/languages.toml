@@ -1,80 +1,25 @@
+
 # Rust
 [[language]]
 name = "rust"
-scope = "source.rust"
-file-types = ["rs"]
-roots = ["Cargo.toml", "Cargo.lock"]
-language-servers = [ "rust-analyzer" ]
-persistent-diagnostic-sources = ["rustc", "clippy"]
-auto-format = true
 formatter = { command = "rustfmt", args = ["--edition", "2024"] }
-indent = { tab-width = 4, unit = "    " }
-comment-tokens = ["//", "///", "//!"]
-block-comment-tokens = [
-    { start = "/*", end = "*/" },
-      { start = "/**", end = "*/" },
-        { start = "/*!", end = "*/" },
-]
-
-[language-server.rust-analyzer]
-command = "rust-analyzer"
 
 # Go
 [[language]]
 name = "go"
-scope = "scope.go"
-file-types = [ "go" ]
-roots = [ "go.mod" ]
-auto-format = true
-indent = { tab-width = 4, unit = "    " }
-language-servers = [ "gopls" ]
 formatter = { command = "goimports" }
-
-[language-server.gopls]
-command = "gopls"
-
-# Java
-[[language]]
-name = "java"
-language-servers = ["jdtls"]
-
-[language-server.jdtls]
-command = "jdtls"
 
 # C
 [[language]]
 name = "c"
-scope = "source.c"
 file-types = ["c", "h"]
-language-servers = ["clangd"]
-auto-format = false
 indent = { tab-width = 4, unit = "    " }
 
 # C++
 [[language]]
 name = "cpp"
-scope = "source.cpp"
 file-types = ["cpp", "cc", "cxx", "hpp", "hxx", "hh"]
-language-servers = ["clangd"]
-auto-format = false
 indent = { tab-width = 4, unit = "    " }
-
-[language-server.clangd]
-command = "clangd"
-
-# Zig
-[[language]]
-name = "zig"
-file-types = ["zig"]
-roots = ["build.zig", "build.zig.zon"]
-scope = "source.zig"
-language-servers = [ "zls" ]
-auto-format = true
-indent = { tab-width = 4, unit = "    " }
-comment-tokens = ["//", "///", "//!"]
-
-[language-server.zls]
-command = "zls"
 
 # Python
 [[language]]
@@ -83,19 +28,13 @@ language-servers = ["ty"]
 auto-format = true
 formatter = { command = "black", args = ["--quiet", "-"], stdin = true }
 
-[language-server.ty]
-command = "ty"
-args = ["server"]
-
-# Bash
+# Markdown
 [[language]]
-name = "bash"
-language-servers = ["bash-language-server"]
+name = "markdown"
+auto-format = true
+formatter = { command = "mdformat", args = ["-"], stdin = true }
 
-[language-server.bash-language-server]
-command = "bash-language-server"
-args = ["start"]
-
+# JavaScript / TypeScript
 [[language]]
 name = "javascript"
 language-servers = ["typescript-language-server", "tailwindcss-ls"]
@@ -115,41 +54,36 @@ language-servers = ["svelteserver", "tailwindcss-ls"]
 auto-format = true
 formatter = { command = "prettier", args = ["--stdin-filepath", "${INPUT}", "--plugin", "prettier-plugin-svelte"], stdin = true }
 
-[language-server.svelteserver]
-command = "svelteserver"
-args = ["--stdio"]
-
 [language-server.tailwindcss-ls]
-command = "tailwindcss-language-server"
-args = ["--stdio"]
 config = { userLanguages = { svelte = "html", "*.svelte" = "html" } }
 
 # Haskell
 [[language]]
 name = "haskell"
 auto-format = true
-language-servers = ["haskell-language-server"]
-
-[language-server.haskell-language-server]
-command = "haskell-language-server-wrapper"
-args = ["--lsp"]
 
 [language-server.haskell-language-server.config.haskell]
 formattingProvider = "ormolu"
 
-# Gleam
+# Roc
+use-grammars = { only = ["roc"] }
+
 [[language]]
-name = "gleam"
-scope = "source.gleam"
-file-types = ["gleam"]
-roots = ["gleam.toml"]
-language-servers = ["gleam_lsp"]
+name = "roc"
+scope = "source.roc"
+file-types = ["roc"]
+shebangs = ["roc"]
+injection-regex = "roc"
+grammar = "roc"
+comment-token = "#"
+indent = { tab-width = 4, unit = "    " }
+language-servers = ["roc"]
 auto-format = true
-indent = { tab-width = 2, unit = "  " }
-comment-tokens = ["//", "///"]
-block-comment-tokens = [{ start = "/*", end = "*/" }]
 
-[language-server.gleam_lsp]
-command = "gleam"
-args = ["lsp"]
+[language-server.roc]
+command = "roc"
+args = ["experimental-lsp"]
 
+[[grammar]]
+name = "roc"
+source = { git = "https://github.com/faldor20/tree-sitter-roc", rev = "19cc6243c82b2f706810ea71fb8d89000b68b335" }

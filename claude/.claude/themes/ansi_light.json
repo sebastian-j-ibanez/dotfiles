@@ -1,0 +1,13 @@
+{
+  "name": "ANSI Light",
+  "base": "light-ansi",
+  "overrides": {
+    "userMessageBackground": "#e6e6e6",
+    "userMessageBackgroundHover": "#efefef",
+    "composerSidebarBackground": "#efefef",
+    "bashMessageBackgroundColor": "#efefef",
+    "memoryBackgroundColor": "#e6e6e6",
+    "selectionBg": "#d8d8d8",
+    "rate_limit_empty": "#d4d4d4"
+  }
+}

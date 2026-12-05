@@ -1,0 +1,30 @@
+# Roc theme for Ghostty
+# Port of the Helix roc theme (colors from roc-lang.org's code snippets).
+# Neutrals + violet/cyan only.
+# Hue mapping: red/magenta -> violet, yellow -> deep violet, green/blue -> cyan, cyan -> teal.
+
+background = #202746
+foreground = #e0d6f0
+cursor-color = #e0d6f0
+cursor-text = #202746
+selection-background = #1e767c
+selection-foreground = #e0d6f0
+
+# normal
+palette = 0=#151517
+palette = 1=#9c7cea
+palette = 2=#4eefd9
+palette = 3=#8a66de
+palette = 4=#1bd6bd
+palette = 5=#b794e0
+palette = 6=#12c9be
+palette = 7=#cccccc
+# bright
+palette = 8=#5a6496
+palette = 9=#b794e0
+palette = 10=#8af4e6
+palette = 11=#9c7cea
+palette = 12=#4eefd9
+palette = 13=#b794e0
+palette = 14=#8af4e6
+palette = 15=#ffffff
