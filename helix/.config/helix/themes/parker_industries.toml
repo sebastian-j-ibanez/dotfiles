@@ -1,0 +1,157 @@
+## parker_industries
+## Armored red & blue suit: brushed titanium-silver canvas, gunmetal ink,
+## anodized crimson and steel-cobalt only (no yellow/ochre).
+## No bold/italics in code syntax: all distinctions are colour.
+
+# --- syntax ---------------------------------------------------------------
+"comment" = "comment"
+
+"keyword" = "crimson"
+"keyword.directive" = "crimson_deep"
+"keyword.operator" = "crimson"
+"keyword.storage" = "crimson"
+
+"type" = "armor_blue"
+"type.builtin" = "crimson"
+"type.enum.variant" = "armor_blue_deep"
+"constructor" = "armor_blue"
+"namespace" = "fg"
+
+"function" = "armor_blue"
+"function.builtin" = "crimson"
+"function.macro" = "crimson_deep"
+"function.method" = "armor_blue"
+
+"constant" = "armor_blue_deep"
+"constant.builtin" = "crimson"
+"constant.numeric" = "crimson_deep"
+"constant.character" = "armor_blue_deep"
+"constant.character.escape" = "crimson"
+
+"string" = "armor_blue_deep"
+"string.regexp" = "crimson_deep"
+"string.special" = "crimson_deep"
+"string.special.url" = { fg = "armor_blue", underline.style = "line" }
+
+"variable" = "fg"
+"variable.builtin" = "crimson"
+"variable.parameter" = "fg"
+"variable.other.member" = "fg"
+
+"attribute" = "crimson_deep"
+"label" = "armor_blue_deep"
+"operator" = "fg"
+"punctuation" = "fg_soft"
+"punctuation.special" = "crimson"
+"special" = "crimson"
+"tag" = "crimson"
+
+# --- markup ---------------------------------------------------------------
+"markup.heading" = "crimson"
+"markup.heading.marker" = "comment"
+"markup.list" = "crimson"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "armor_blue", underline.style = "line" }
+"markup.link.text" = "armor_blue"
+"markup.link.label" = "armor_blue_deep"
+"markup.quote" = "comment"
+"markup.raw" = "armor_blue_deep"
+
+# --- diff -----------------------------------------------------------------
+"diff.plus" = "armor_blue"
+"diff.minus" = "crimson"
+"diff.delta" = "comment"
+
+# --- ui -------------------------------------------------------------------
+"ui.background" = { fg = "fg", bg = "bg" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "fg", bg = "bg_alt" }
+"ui.text.inactive" = "comment"
+"ui.text.info" = "fg"
+"ui.text.directory" = "armor_blue"
+
+"ui.cursor" = { fg = "bg", bg = "fg_soft" }
+"ui.cursor.primary" = { fg = "bg", bg = "fg" }
+"ui.cursor.primary.insert" = { fg = "bg", bg = "armor_blue" }
+"ui.cursor.primary.select" = { fg = "bg", bg = "crimson" }
+"ui.cursor.match" = { bg = "match" }
+
+"ui.selection" = { bg = "selection_alt" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.cursorline.primary" = { bg = "bg_alt" }
+"ui.cursorcolumn.primary" = { bg = "bg_alt" }
+
+"ui.gutter" = { bg = "bg" }
+"ui.gutter.selected" = { bg = "bg_alt" }
+"ui.linenr" = "linenr"
+"ui.linenr.selected" = { fg = "crimson", bg = "bg_alt" }
+
+"ui.statusline" = { fg = "fg", bg = "bg_ui" }
+"ui.statusline.inactive" = { fg = "comment", bg = "bg_alt" }
+"ui.statusline.normal" = { fg = "bg", bg = "armor_blue_deep" }
+"ui.statusline.insert" = { fg = "bg", bg = "armor_blue" }
+"ui.statusline.select" = { fg = "bg", bg = "crimson" }
+"ui.statusline.separator" = { fg = "border" }
+
+"ui.bufferline" = { fg = "comment", bg = "bg_ui" }
+"ui.bufferline.active" = { fg = "fg", bg = "bg" }
+"ui.bufferline.background" = { bg = "bg_ui" }
+
+"ui.popup" = { fg = "fg", bg = "bg_ui" }
+"ui.popup.info" = { fg = "fg", bg = "bg_ui" }
+"ui.help" = { fg = "fg", bg = "bg_ui" }
+"ui.menu" = { fg = "fg", bg = "bg_ui" }
+"ui.menu.selected" = { fg = "fg", bg = "selection" }
+"ui.menu.scroll" = { fg = "linenr", bg = "bg_ui" }
+"ui.picker.header" = { bg = "bg_ui" }
+"ui.picker.header.column.active" = { fg = "armor_blue", underline.style = "line" }
+
+"ui.window" = "border"
+"ui.highlight" = { bg = "selection_alt" }
+"ui.virtual.ruler" = { bg = "bg_alt" }
+"ui.virtual.whitespace" = "border"
+"ui.virtual.indent-guide" = "border"
+"ui.virtual.wrap" = "linenr"
+"ui.virtual.inlay-hint" = "comment"
+"ui.virtual.jump-label" = { fg = "bg", bg = "crimson" }
+
+"ui.debug.breakpoint" = "crimson"
+"ui.debug.active" = "armor_blue"
+
+# --- diagnostics ----------------------------------------------------------
+"error" = "crimson"
+"warning" = "crimson_deep"
+"info" = "armor_blue"
+"hint" = "comment"
+
+"diagnostic.error" = { underline = { style = "curl", color = "crimson" } }
+"diagnostic.warning" = { underline = { style = "curl", color = "crimson_deep" } }
+"diagnostic.info" = { underline = { style = "curl", color = "armor_blue" } }
+"diagnostic.hint" = { underline = { style = "curl", color = "comment" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+[palette]
+# brushed titanium-silver & gunmetal ink
+bg = "#f2f4f7"
+fg = "#171b22"
+fg_soft = "#4c5666"
+comment = "#6c778a"
+
+# anodized suit crimson & armor steel-blue (red & blue only)
+crimson = "#b81d2c"
+crimson_deep = "#82111d"
+armor_blue = "#1e4e8c"
+armor_blue_deep = "#13335e"
+
+# machined alloy ui surfaces & raised silver webbing
+bg_alt = "#e7ebf0"
+bg_ui = "#dde2ea"
+border = "#c4ccd8"
+linenr = "#8e99ab"
+selection = "#ccddf2"
+selection_alt = "#dde8f7"
+match = "#f2cfd4"

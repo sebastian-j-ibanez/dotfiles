@@ -1,0 +1,28 @@
+# Parker Industries theme for Ghostty
+# Brushed titanium-silver, gunmetal ink, anodized Raimi crimson, and armor steel-blue.
+
+background = #f2f4f7
+foreground = #171b22
+cursor-color = #b81d2c
+cursor-text = #f2f4f7
+selection-background = #ccddf2
+selection-foreground = #171b22
+
+# normal
+palette = 0=#171b22
+palette = 1=#b81d2c
+palette = 2=#1e4e8c
+palette = 3=#82111d
+palette = 4=#1e4e8c
+palette = 5=#82111d
+palette = 6=#13335e
+palette = 7=#6c778a
+# bright
+palette = 8=#8793a6
+palette = 9=#d12839
+palette = 10=#2a64ad
+palette = 11=#9e1928
+palette = 12=#2a64ad
+palette = 13=#9e1928
+palette = 14=#1b4680
+palette = 15=#c4ccd8

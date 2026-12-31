@@ -1,0 +1,158 @@
+## webhead
+## Silver Age / Ditko comic print: warm newsprint, India ink, faded vermilion,
+## dusty halftone steel-blue, and restrained Ben-Day ochre.
+## No bold/italics in code syntax: all distinctions are colour.
+
+# --- syntax ---------------------------------------------------------------
+"comment" = "comment"
+
+"keyword" = "vermilion"
+"keyword.directive" = "ochre"
+"keyword.operator" = "vermilion"
+"keyword.storage" = "vermilion"
+
+"type" = "steel"
+"type.builtin" = "vermilion"
+"type.enum.variant" = "steel_deep"
+"constructor" = "steel"
+"namespace" = "fg"
+
+"function" = "steel"
+"function.builtin" = "vermilion"
+"function.macro" = "vermilion_deep"
+"function.method" = "steel"
+
+"constant" = "steel_deep"
+"constant.builtin" = "vermilion"
+"constant.numeric" = "vermilion_deep"
+"constant.character" = "steel_deep"
+"constant.character.escape" = "ochre"
+
+"string" = "steel_deep"
+"string.regexp" = "ochre"
+"string.special" = "vermilion_deep"
+"string.special.url" = { fg = "steel", underline.style = "line" }
+
+"variable" = "fg"
+"variable.builtin" = "vermilion"
+"variable.parameter" = "fg"
+"variable.other.member" = "fg"
+
+"attribute" = "ochre"
+"label" = "steel_deep"
+"operator" = "fg"
+"punctuation" = "fg_soft"
+"punctuation.special" = "vermilion"
+"special" = "ochre"
+"tag" = "vermilion"
+
+# --- markup ---------------------------------------------------------------
+"markup.heading" = "vermilion"
+"markup.heading.marker" = "comment"
+"markup.list" = "vermilion"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "steel", underline.style = "line" }
+"markup.link.text" = "steel"
+"markup.link.label" = "steel_deep"
+"markup.quote" = "comment"
+"markup.raw" = "steel_deep"
+
+# --- diff -----------------------------------------------------------------
+"diff.plus" = "steel"
+"diff.minus" = "vermilion"
+"diff.delta" = "ochre"
+
+# --- ui -------------------------------------------------------------------
+"ui.background" = { fg = "fg", bg = "bg" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "fg", bg = "bg_alt" }
+"ui.text.inactive" = "comment"
+"ui.text.info" = "fg"
+"ui.text.directory" = "steel"
+
+"ui.cursor" = { fg = "bg", bg = "fg_soft" }
+"ui.cursor.primary" = { fg = "bg", bg = "fg" }
+"ui.cursor.primary.insert" = { fg = "bg", bg = "steel" }
+"ui.cursor.primary.select" = { fg = "bg", bg = "vermilion" }
+"ui.cursor.match" = { bg = "match" }
+
+"ui.selection" = { bg = "selection_alt" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.cursorline.primary" = { bg = "bg_alt" }
+"ui.cursorcolumn.primary" = { bg = "bg_alt" }
+
+"ui.gutter" = { bg = "bg" }
+"ui.gutter.selected" = { bg = "bg_alt" }
+"ui.linenr" = "linenr"
+"ui.linenr.selected" = { fg = "vermilion", bg = "bg_alt" }
+
+"ui.statusline" = { fg = "fg", bg = "bg_ui" }
+"ui.statusline.inactive" = { fg = "comment", bg = "bg_alt" }
+"ui.statusline.normal" = { fg = "bg", bg = "steel_deep" }
+"ui.statusline.insert" = { fg = "bg", bg = "steel" }
+"ui.statusline.select" = { fg = "bg", bg = "vermilion" }
+"ui.statusline.separator" = { fg = "border" }
+
+"ui.bufferline" = { fg = "comment", bg = "bg_ui" }
+"ui.bufferline.active" = { fg = "fg", bg = "bg" }
+"ui.bufferline.background" = { bg = "bg_ui" }
+
+"ui.popup" = { fg = "fg", bg = "bg_ui" }
+"ui.popup.info" = { fg = "fg", bg = "bg_ui" }
+"ui.help" = { fg = "fg", bg = "bg_ui" }
+"ui.menu" = { fg = "fg", bg = "bg_ui" }
+"ui.menu.selected" = { fg = "fg", bg = "selection" }
+"ui.menu.scroll" = { fg = "linenr", bg = "bg_ui" }
+"ui.picker.header" = { bg = "bg_ui" }
+"ui.picker.header.column.active" = { fg = "steel", underline.style = "line" }
+
+"ui.window" = "border"
+"ui.highlight" = { bg = "selection_alt" }
+"ui.virtual.ruler" = { bg = "bg_alt" }
+"ui.virtual.whitespace" = "border"
+"ui.virtual.indent-guide" = "border"
+"ui.virtual.wrap" = "linenr"
+"ui.virtual.inlay-hint" = "comment"
+"ui.virtual.jump-label" = { fg = "bg", bg = "vermilion" }
+
+"ui.debug.breakpoint" = "vermilion"
+"ui.debug.active" = "steel"
+
+# --- diagnostics ----------------------------------------------------------
+"error" = "vermilion"
+"warning" = "ochre"
+"info" = "steel"
+"hint" = "comment"
+
+"diagnostic.error" = { underline = { style = "curl", color = "vermilion" } }
+"diagnostic.warning" = { underline = { style = "curl", color = "ochre" } }
+"diagnostic.info" = { underline = { style = "curl", color = "steel" } }
+"diagnostic.hint" = { underline = { style = "curl", color = "comment" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+[palette]
+# crisp archival paper & India ink
+bg = "#f7f5f0"
+fg = "#1f1d1a"
+fg_soft = "#54504a"
+comment = "#757068"
+
+# 4-color process comic inks
+vermilion = "#cf422e"
+vermilion_deep = "#9e2e1f"
+steel = "#326b9c"
+steel_deep = "#214b73"
+ochre = "#9e6918"
+
+# ui surfaces & paper margins
+bg_alt = "#efede7"
+bg_ui = "#e7e4dc"
+border = "#d5d1c7"
+linenr = "#a39f95"
+selection = "#d4e3f2"
+selection_alt = "#e3edf7"
+match = "#f5d4cc"
