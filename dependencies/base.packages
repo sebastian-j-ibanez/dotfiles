@@ -1,9 +1,11 @@
 # Base packages installed via setup.sh
 
+bash-completion
 delve
 docker
 docker-compose
 ducker
+eza
 firefox
 ghostty
 git

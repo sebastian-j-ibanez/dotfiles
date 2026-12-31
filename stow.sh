@@ -1,8 +1,7 @@
-#! /usr/bin/zsh
+#! /usr/bin/bash
 
-stow --adopt -t ~ zsh
-stow --adopt -t ~ ghostty
-stow --adopt -t ~ git
-stow --adopt -t ~ helix
-
-git checkout .
+if [[ -e ~/.bashrc && ! -L ~/.bashrc ]]; then
+  mv --backup=numbered ~/.bashrc ~/.bashrc.bak || exit 1
+fi
+stow -t ~ bash || exit 1
+stow -t ~ ghostty git helix
