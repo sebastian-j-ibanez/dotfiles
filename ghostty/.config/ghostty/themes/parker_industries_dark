@@ -1,0 +1,27 @@
+# Parker Industries Dark
+background = #0d1420
+foreground = #dbe3ee
+cursor-color = #ff6675
+cursor-text = #0d1420
+selection-background = #263e60
+selection-foreground = #dbe3ee
+
+# Normal
+palette = 0=#1a283b
+palette = 1=#ff6675
+palette = 2=#83b7ee
+palette = 3=#ffa1aa
+palette = 4=#69aaff
+palette = 5=#ea8197
+palette = 6=#a1c6ee
+palette = 7=#abb9cc
+
+# Bright
+palette = 8=#899bb3
+palette = 9=#ff8590
+palette = 10=#a3ceff
+palette = 11=#ffc1c7
+palette = 12=#90c2ff
+palette = 13=#ffa5b8
+palette = 14=#c2defa
+palette = 15=#f2f4f7

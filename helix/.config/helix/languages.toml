@@ -66,8 +66,6 @@ auto-format = true
 formattingProvider = "ormolu"
 
 # Roc
-use-grammars = { only = ["roc"] }
-
 [[language]]
 name = "roc"
 scope = "source.roc"

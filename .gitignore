@@ -1,5 +1,4 @@
 zsh/.private/*
 
-# Yerba theme symlinks
-helix/.config/helix/themes/yerba.toml
-ghostty/.config/ghostty/themes/yerba
+# Compiled Helix Tree-sitter grammar override
+helix/.config/helix/runtime/grammars/haskell.so

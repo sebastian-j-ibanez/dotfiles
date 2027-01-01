@@ -1,0 +1,23 @@
+# Parker Industries after dark. Keep the original syntax and mode cues.
+inherits = "parker_industries"
+
+[palette]
+# Midnight navy and brushed steel
+bg = "#0d1420"
+fg = "#dbe3ee"
+fg_soft = "#abb9cc"
+comment = "#899bb3"
+
+# Crimson keywords, cobalt functions and lighter steel-blue strings
+crimson = "#ff6675"
+crimson_deep = "#ffa1aa"
+armor_blue = "#69aaff"
+armor_blue_deep = "#a1c6ee"
+
+bg_alt = "#141f30"
+bg_ui = "#1a283b"
+border = "#34465e"
+linenr = "#697e99"
+selection = "#263e60"
+selection_alt = "#1c304b"
+match = "#492531"
